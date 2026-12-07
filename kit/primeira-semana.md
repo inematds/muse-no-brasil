@@ -2,7 +2,7 @@
 
 | dia | faça | pedido pronto |
 |---|---|---|
-| 1 | Entre com a conta da Meta (18+), escolha nome e avatar e conecte o WhatsApp. | — |
+| 1 | Entre com a conta da Meta (18+), escolha nome e avatar e conecte o WhatsApp (a liberação é gradual e não vale para WhatsApp Business: se não aparecer, use o app ou o site). | — |
 | 2 | Compare o preço de algo que você ia comprar mesmo. | nº 1 |
 | 3 | Ligue um alerta de preço ou de passagem. | nº 2 ou nº 6 |
 | 4 | Conecte o e-mail **só com leitura** e peça o resumo diário. | nº 8 |

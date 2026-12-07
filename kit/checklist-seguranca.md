@@ -16,4 +16,4 @@ um erro de interpretação ou de um site mal-intencionado que tenta dar ordens a
 ## Sinal de alerta
 
 O Muse pediu para aprovar algo que você não pediu, ou o valor está diferente do que você viu na loja?
-**Negue, abra a página pelo navegador do próprio Muse e confira.** Na dúvida, não aprove.
+**Negue. Depois abra a página da loja você mesmo, no navegador do seu celular ou computador (fora do Muse), e confira.** Na dúvida, não aprove.

@@ -1,6 +1,6 @@
 # 15 pedidos prontos para o Muse (copiar e colar)
 
-Pensados para o app, o site e o WhatsApp. Troque o que está entre `< >`. Em todo pedido que envolve
+Pensados para o app, o site e o WhatsApp. Se o Muse disser que ainda não faz algum deles na sua conta, comece pelo nº 1 e volte depois: os recursos estão sendo liberados aos poucos. Troque o que está entre `< >`. Em todo pedido que envolve
 compra, e-mail ou cadastro, o Muse para e pede a sua aprovação: leia antes de aprovar.
 
 ## Preço e compras (com os parceiros do lançamento)
@@ -10,7 +10,7 @@ compra, e-mail ou cadastro, o Muse para e pede a sua aprovação: leia antes de 
 2. **Alerta de queda de preço**
    `Acompanhe o preço do <produto> todos os dias às 8h e me avise só quando cair abaixo de R$ <valor>. Diga a loja e o link.`
 3. **Lista do mercado** (depende do parceiro estar liberado na sua conta)
-   `Monte o carrinho da minha lista: <itens>. Compare o total em dois mercados parceiros e me mostre a diferença antes de qualquer pedido.`
+   `Monte a minha lista: <itens>. Compare o total nas lojas parceiras que vendem esses itens e me mostre a diferença antes de qualquer pedido.`
 4. **Acompanhar encomenda** (depende do parceiro estar liberado na sua conta)
    `Acompanhe as minhas encomendas em andamento e me mande um resumo no WhatsApp quando o status mudar.`
 

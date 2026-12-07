@@ -6,7 +6,7 @@
 | Power | R$ 86/mês | 500 milhões de tokens por semana | quem roda rotinas todo dia e cria mini-apps |
 | Máximo | R$ 429/mês | 3 bilhões de tokens por semana | trabalho longo de vários passos todo dia |
 
-Os planos pagos rodam o Muse Wonder, o modelo mais capaz da Meta para trabalho longo.
+Os planos pagos rodam o Muse Wonder, o modelo da Meta para tarefas longas. Token é a unidade que mede quanto texto a IA lê e escreve: quanto mais tarefas, mais tokens.
 A Meta não publicou tabela oficial de preços para o Brasil: confira no app antes de assinar.
 
 ## Regra prática
