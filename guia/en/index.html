@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<!--
+  Guide (EN) for the "Muse no Brasil" kit. Versions: ../ (PT) and ../es/. Facts checked on December 7, 2026.
+  Independent analysis, not affiliated with Meta: never use the Meta/Muse logo as a seal.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse in Brazil — the free kit to use Meta's agent without surprises</title>
+<meta name="description" content="A free, independent INEMA kit for using Muse, Meta's personal agent, in Brazil: ready-made requests, safety rules, which plan to choose and the first week with one step per day.">
+<meta property="og:title" content="Muse in Brazil — free kit">
+<meta property="og:description" content="Muse is here in Brazil. It works for you. You decide how far. Free kit at inema.club, right on the internet.">
+<meta property="og:image" content="https://inematds.github.io/muse-no-brasil/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/muse-no-brasil/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/muse-no-brasil/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/muse-no-brasil/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;      /* yellow as fill + text on top of it */
+    --amb-t:#FACC15;                      /* yellow as text: dark mode only */
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* top bar: just the brand and the language */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOP: the 5-second test happens here */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
+  .hero h1{letter-spacing:-.03em}
+  .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
+  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem;color:var(--txt)}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em;color:var(--txt)}
+
+  /* placeholder box for an image that does not exist yet */
+  .ph{margin:0;border:1.5px dashed var(--dash);border-radius:16px;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(127,127,150,.07) 14px 28px),var(--bg2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px;color:var(--mut)}
+  .ph svg{width:26px;height:26px}
+  .ph b{font:600 .8125rem/1.35 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--txt)}
+  .ph span{font-size:.9rem;line-height:1.4;max-width:26em}
+  .antesdepois{padding:0;aspect-ratio:4/3;position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:0;overflow:hidden}
+  .antesdepois .lado{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:16px;text-align:left}
+  .antesdepois .lado + .lado{border-left:1.5px dashed var(--dash);background:rgba(250,204,21,.06)}
+  .antesdepois .rot{font:800 .8125rem Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--txt)}
+  .antesdepois .lado span{font-size:.9rem;max-width:none}
+  .antesdepois .selo{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:max-content;max-width:86%;display:flex;flex-direction:column;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--dash);border-radius:12px;padding:12px 16px}
+
+  /* sections */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:38em}
+
+  /* steps: all with the same shape */
+  .passos{margin-top:34px;display:grid;gap:16px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+  .passo > *{min-width:0}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.vigia{background:var(--fill);border-color:var(--fill);color:var(--tinta)}   /* the kit's program */
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}            /* the AI: another piece, another color */
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .ph-passo{aspect-ratio:4/3}
+  .dica{grid-column:1/-1;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px}
+  .dica b{font-family:Sora,sans-serif;font-weight:600}
+
+  /* videos: two shorts, vertical */
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,230px));gap:16px;margin-top:26px}
+  .ph-short{aspect-ratio:9/16;padding:14px}
+
+  /* needs / does not do */
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* start */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .depois{margin-top:18px;color:var(--mut);font-size:.97rem;display:grid;gap:6px}
+
+  /* questions */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  /* closing */
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:34px;padding-bottom:48px}
+    .antesdepois{aspect-ratio:16/10}
+    .passo{grid-template-columns:1fr;gap:18px}
+    .ph-passo{aspect-ratio:16/9}
+    .duas{grid-template-columns:1fr}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .nome{margin-bottom:12px;font-size:.875rem}
+    .antesdepois{aspect-ratio:4/3} .antesdepois .selo{top:30%}
+    .lead{margin-top:16px}
+    .cta{margin-top:20px} .cta .btn{flex:1 1 auto}
+    .fatos{margin-top:20px}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .tag{margin-top:0}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .ph-short{padding:10px}
+    .pedido-barra .btn{width:100%}
+  }
+  /* ===== full v2: what came back ===== */
+  :root{--azul:#3B9EFF}
+  body.light{--azul:#0b63c4}
+  .topo .wrap{flex-wrap:wrap}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut);font-weight:600}
+  .menu a:hover{color:var(--txt)}
+  /* strong name: big VIGIA in blue (banner rule V11) + the kit name */
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
+  .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  /* audiences */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+  /* steps without image: one column */
+  .passos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .passo{grid-template-columns:1fr;display:block}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  /* three ways */
+  .jeitos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+  .jeito{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+  .jeito:first-child{border-color:var(--fill)}
+  .jeito .num{font:600 .75rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jeito h3{font-size:1.35rem;font-weight:800}
+  .jeito .bom{font-weight:600}
+  .jeito p{font-size:.97rem}
+  .jeito .origem{margin-top:auto;color:var(--mut);font-size:.88rem}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash);color:var(--txt)}
+  .tabela-wrap{overflow-x:auto;margin-top:22px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;color:var(--mut);white-space:nowrap}
+  /* silence / note */
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .mut{color:var(--mut);font-size:.97rem}
+  .partes{margin:12px 0 0;padding-left:1.3em;display:grid;gap:8px}
+  .bloco .lista{margin:8px 0 12px}
+  /* videos */
+  .videos{grid-template-columns:repeat(2,minmax(0,260px))}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+  /* proof */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.2rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  #prova .sub{margin-top:20px;max-width:52em;font-size:.93rem}
+  @media (max-width:900px){
+    .publicos,.jeitos{grid-template-columns:1fr}
+    .passos{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+  }
+  @media (max-width:480px){
+    .numeros{grid-template-columns:1fr}
+    .videos{grid-template-columns:1fr 1fr}
+  }
+  .largo.m{max-width:760px}
+  /* top: the right-hand image takes the height of the text, without floating */
+  .hero .wrap{align-items:stretch}
+  .hero-img{display:flex}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .largo.topo-sec{margin:0 0 40px}
+  @media (max-width:900px){ .hero-img img{height:auto;aspect-ratio:3/2} }
+  .diag{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 10px 6px;position:relative}
+  .diag svg{width:100%;height:auto;display:block}
+  .diag .ctl{display:flex;justify-content:space-between;align-items:center;padding:4px 8px 8px;font:600 .78rem Sora;color:var(--mut)}
+  .diag .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora;cursor:pointer}
+  .diag .ctl button:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
+  .nd rect{fill:var(--nd);stroke:var(--line);stroke-width:1.5;transition:fill .35s,stroke .35s}
+  .nd.on rect{fill:var(--ndon);stroke:var(--amb)}
+  .nd.wait rect{stroke:var(--amb);stroke-dasharray:6 5}
+  .nd .t{font:700 15px Sora,sans-serif;fill:var(--txt)}
+  .nd .s{font:400 12.5px Inter,sans-serif;fill:var(--mut)}
+  .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
+  .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
+  .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
+  body.light .ping{fill:#854d0e}
+  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
+  .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: two images on the right at the top (banner next to the title, hero next to the button) */
+  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
+  .h-top{grid-area:top}.h-bot{grid-area:bot}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+  .h-bot .lead{margin-top:0}
+  /* flow diagram next to the 4 steps */
+  .fluxo{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;margin-top:30px;align-items:start}
+  .fluxo-diag{position:sticky;top:16px}
+  .fluxo .passos{margin-top:0;grid-template-columns:1fr}
+  .legenda{color:var(--mut);font-size:.85rem;margin-top:8px;text-align:center}
+  .jeito .diag{margin-bottom:6px}
+  .ver-fluxo{font:600 .85rem Sora,sans-serif;text-decoration:none}
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1"}
+    .fluxo{grid-template-columns:1fr}
+    .fluxo-diag{position:static;max-width:380px;margin:0 auto;width:100%}
+  }
+  /* v2.3 */
+  .hero .wrap{align-items:start}
+  .h-top .lead{margin-top:18px}
+  .h-bot{align-self:start}
+  .hero .f1{align-self:start}
+  .hero .f2{align-self:center}
+  .fluxo-baixo{max-width:420px;margin:26px auto 0}
+  .passos{grid-template-columns:1fr !important;max-width:860px}
+  .kicker{font:800 .8rem Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amb-t);margin-bottom:10px}
+  .kicker-s{font:700 .78rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:10px;text-align:center}
+  .diags3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .questao .sub{margin-top:12px}
+  @media (max-width:900px){
+    .diags3{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+  }
+  /* v2.4: breathing room */
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+  .largo.topo-sec{margin:0}
+  #jeitos .jeitos{gap:24px;margin-top:32px}
+  #jeitos .tabela-wrap{margin-top:48px}
+  #jeitos .kicker-s{margin-top:56px !important;margin-bottom:16px}
+  #jeitos .diags3{gap:24px}
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  /* v2.5 */
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:340px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .origem{color:var(--mut);font-size:.9rem}
+  .jl-txt .analogia{margin-top:4px}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+  @media (max-width:900px){.jeito-l{grid-template-columns:1fr}.jl-diag{max-width:380px;width:100%;margin:0 auto}}
+  /* v2.6 (rules of November 27 and December 2, 2026): short 3-line headline, banner at the top, mobile with the banner right below the title */
+  .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
+  .hero .f2,.hero .f1{align-self:start}
+  .frase + .tres-j + .analogia{margin-top:20px}
+  .jl-txt p + p{margin-top:0}
+  @media (max-width:900px){ .hero .wrap{grid-template-areas:"top" "f2" "bot" "f1"} }
+  @media (max-width:480px){ .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)} }
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections">
+    <a href="#partes">4 parts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Video</a><a href="#prova">Numbers</a>
+  </nav>
+  <span class="lang" aria-label="Language">
+    <a href="../">PT</a>
+    <a class="on" href="./" aria-current="true">EN</a>
+    <a href="../es/">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== TOP: strong name + headline + summary + action + standard banner ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="vigia">Muse</span> <span class="esp">in Brazil · free kit</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Muse is here in Brazil.</span> <span class="l">It works for you.</span> <span class="l"><em>You decide how far.</em></span></span>
+    </h1>
+    <p class="lead">Muse, Meta's personal agent, researches, compares prices and builds tools for you, and keeps working with the app closed. This free kit shows what to ask first, what not to unlock at the start and which plan is worth it. You get value from day one without handing over your card blindly.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Muse in Brazil: the kit to start without surprises, with ready-made requests, safety, which plan and the first week" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copy the first request
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#partes">See the 4 parts</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free, independent kit, not affiliated with Meta.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>All you need is a Meta account (18 or older) and the app, the website or WhatsApp.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>15 ready-made requests, 8 safety rules and a week with one step per day.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Smiling woman holding her phone, with a shopping bag beside her" width="1100" height="734"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== IN ONE SENTENCE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>You want Muse to work for you without the risk of it spending what it shouldn't.</strong> This free INEMA kit lays out the path for the first week, in four parts:</p>
+  <ul class="tres-j">
+    <li><b>the ready-made requests</b>: 15 requests to copy and paste;</li>
+    <li><b>the safety rules</b>: 8 rules before connecting email or a card;</li>
+    <li><b>which plan</b>: free, Power or Máximo, and when to switch;</li>
+    <li><b>the first week</b>: one step per day, from sign-up to the first mini-app (a tool Muse builds that you keep and use again).</li>
+  </ul>
+  <p class="analogia"><b>What Muse is:</b> a personal agent, more than a chatbot that only answers. It researches, plans and carries out tasks, even after you close the app, because it works on a computer of its own, isolated, in the cloud (a Meta computer on the internet that you don't need to turn on). <b>In everyday terms:</b> it's an assistant with their own desk at the office. You leave a note and go; they work and let you know when they're done, but they don't pay for anything without your signature.</p>
+</div></div></section>
+
+<!-- ========== WHO IT'S FOR ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it's for</p>
+  <h2>It's for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img src="../assets/quem-compras.jpg" alt="Woman on the couch comparing prices on her phone, with a package beside her" loading="lazy" width="760" height="507">
+      <h3>You shop online</h3>
+      <p>Before buying, you want a table with the upfront price, the installment price, shipping and delivery time, and an alert when the price drops. Without Muse buying anything on its own.</p>
+      <p class="usa">Use: <b>requests 1 and 2</b></p></article>
+    <article class="pub"><img src="../assets/quem-viagem.jpg" alt="Man at the airport looking at his phone, with his suitcase beside him" loading="lazy" width="760" height="507">
+      <h3>You plan trips</h3>
+      <p>You want three flight, hotel and car options within budget and a cheap-fare alert, with no impulse bookings.</p>
+      <p class="usa">Use: <b>requests 5 and 6</b></p></article>
+    <article class="pub"><img src="../assets/quem-rotina.jpg" alt="Woman at a counter with a laptop and a phone, in the morning" loading="lazy" width="760" height="507">
+      <h3>Your routine has too many emails and bills</h3>
+      <p>You want your email summary on WhatsApp in the morning, your forgotten subscriptions in a list and a simple tool to track the month's spending.</p>
+      <p class="usa">Use: <b>requests 8, 9 and 11</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== HOW IT WORKS: 4 steps ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="Muse in Brazil: what Muse is, ready-made requests, safety rules, which plan, first week and your questions" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>How Muse works for you, in 4 steps</h2>
+  <p class="sub">You step in at step 1 and step 3. The rest of the time, Muse works and you go about your day.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>You ask, with a ready-made request</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Pick a request from the kit, replace what's between &lt; &gt; and paste it into the app, the website or WhatsApp.</p></div>
+      <div class="quem"><span class="tag vigia">The kit</span><p>Each request already says what to do and what not to do, like "don't buy anything".</p></div>
+      <p class="porque"><span>Why</span>A clear request keeps it from doing more than you wanted.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Muse works, even with the app closed</h3></header>
+      <div class="quem"><span class="tag ia">Muse</span><p>Uses its computer in the cloud: opens websites, compares, saves files.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Close the app and go about your day.</p></div>
+      <p class="porque"><span>Why</span>That's what sets an agent apart from a chatbot: it keeps going after you leave.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Before buying or sending, it stops</h3></header>
+      <div class="quem"><span class="tag ia">Muse</span><p>Asks for your approval before sensitive actions, like a purchase or an email.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Read the whole approval request: amount, store, address and quantity.</p></div>
+      <p class="porque"><span>Why</span>Approving without reading is the same as having no approval at all.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>The result arrives</h3></header>
+      <div class="quem"><span class="tag ia">Muse</span><p>Lets you know when it's done, with the table, the summary or the finished tool.</p></div>
+      <div class="quem"><span class="tag">You</span><p>Decide the next step.</p></div>
+      <p class="porque"><span>Why</span>It does the tedious part; the decision stays with you.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== THE 4 PARTS ========== -->
+<section id="partes"><div class="wrap">
+  <p class="kicker">The 4 parts</p>
+  <h2>Four parts. Each one answers a question.</h2>
+  <p class="sub">What to ask, how far to unlock, how much to pay and where to start. The kit covers all four in plain text, easy to read on your phone.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="jl-diag">
+<div class="diag" data-diag>
+<div class="ctl"><span data-rot>A ready-made request</span><button type="button" data-btn>Pause</button></div>
+<svg viewBox="0 0 360 450" role="img" aria-label="Diagram of a ready-made request: you paste the request, Muse compares the stores, the table arrives on your phone and the purchase only happens with your yes">
+<line class="lnk" x1="30" y1="76" x2="30" y2="374"/>
+<text class="lb" x="46" y="104">you can close the app</text>
+<text class="lb" x="46" y="210">it lets you know when it's done</text>
+<text class="lb" x="46" y="322">the request already says: don't buy</text>
+<g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · You paste the request</text><text class="s" x="16" y="43">in the app, website or WhatsApp</text></g>
+<g class="nd wait" data-dwell="3200" data-checks="store 1|store 2|store 3|table ready ✓" data-pref="comparing:" transform="translate(30,124)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · Muse compares</text><text class="s" x="16" y="43">on its own computer, in the cloud</text></g>
+<g class="nd" data-dwell="1300" transform="translate(30,240)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · The table arrives</text><text class="s" x="16" y="43">store, price, shipping and time</text></g>
+<g class="nd wait" data-dwell="2600" data-checks="waiting for you|waiting for you|you decide ✓" data-pref="purchase:" transform="translate(30,346)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">4 · Buy? Only with your yes</text><text class="s" x="16" y="43">and only if you want to</text></g>
+<text class="ping" x="180" y="436" text-anchor="middle" data-ping></text>
+<circle class="ring" r="20"/><circle class="tok" r="9"/>
+</svg>
+</div>
+      </div>
+      <div class="jl-txt">
+      <p class="num">Part 1</p>
+      <h3>The ready-made requests</h3>
+      <p class="bom">To know what to ask, the right way.</p>
+      <p>15 requests to copy and paste, in five groups: prices and shopping, travel, routine, building your own tool, and work. You only replace what's between &lt; &gt;. The ones that involve buying or sending already say "don't buy" or "don't send".</p>
+      <p>One example is the mini-app: a tool Muse builds from your description that you save and come back to, like a monthly spending tracker (Meta calls these Spaces).</p>
+      <p class="analogia"><b>In everyday terms:</b> it's the list you hand to whoever goes to the grocery store. With brand, quantity and maximum price written down, they don't come back with something else.</p>
+      <ul class="chips"><li>prices and shopping</li><li>travel</li><li>routine</li><li>mini-app</li><li>work</li></ul>
+      <p class="origem">In the kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/pedidos-prontos.md" target="_blank" rel="noopener">the 15 ready-made requests</a> (in Portuguese).</p>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-diag">
+<div class="diag" data-diag>
+<div class="ctl"><span data-rot>Unlock gradually</span><button type="button" data-btn>Pause</button></div>
+<svg viewBox="0 0 360 450" role="img" aria-label="Diagram of the safety rules: research only at first, then one service at a time, read-only before editing and sending, and the card last, with a review every week">
+<line class="lnk" x1="30" y1="76" x2="30" y2="374"/>
+<text class="lb" x="46" y="104">nothing that touches money</text>
+<text class="lb" x="46" y="210">only what the task needs</text>
+<text class="lb" x="46" y="322">every week: review the connections</text>
+<g class="nd" data-dwell="1100" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · Week 1: research only</text><text class="s" x="16" y="43">compare, summarize, watch prices</text></g>
+<g class="nd" data-dwell="1100" transform="translate(30,124)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · One service at a time</text><text class="s" x="16" y="43">email first; calendar can wait</text></g>
+<g class="nd wait" data-dwell="3000" data-checks="read: allowed|edit: later|send: later" data-pref="" transform="translate(30,240)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · Read-only first</text><text class="s" x="16" y="43">reading doesn't break anything</text></g>
+<g class="nd" data-dwell="1500" transform="translate(30,346)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">4 · Card last</text><text class="s" x="16" y="43">with a low limit or a virtual one</text></g>
+<text class="ping" x="180" y="436" text-anchor="middle" data-ping></text>
+<circle class="ring" r="20"/><circle class="tok" r="9"/>
+</svg>
+</div>
+      </div>
+      <div class="jl-txt">
+      <p class="num">Part 2</p>
+      <h3>The safety rules</h3>
+      <p class="bom">To connect gradually and have no regrets.</p>
+      <p>8 rules to read before letting Muse act for you: start with what doesn't touch money, connect one service at a time, prefer read-only, leave bank and card for last, read the whole approval request and review the connections every week. And one warning sign: if it asks you to approve something you didn't ask for, or the amount differs from what you saw in the store, say no.</p>
+      <p class="analogia"><b>In everyday terms:</b> the key you leave with whoever waters your plants. You hand over the gate key, not the safe key.</p>
+      <ul class="chips"><li>read-only first</li><li>one service at a time</li><li>card last</li><li>weekly review</li></ul>
+      <p class="origem">In the kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/checklist-seguranca.md" target="_blank" rel="noopener">the safety checklist</a> (in Portuguese).</p>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-diag">
+<div class="diag" data-diag>
+<div class="ctl"><span data-rot>Which plan</span><button type="button" data-btn>Pause</button></div>
+<svg viewBox="0 0 360 450" role="img" aria-label="Diagram of which plan to choose: start on free, use it for two weeks, see whether you hit the limit before midweek and only then move to Power">
+<line class="lnk" x1="30" y1="76" x2="30" y2="374"/>
+<text class="lb" x="46" y="104">with the ready-made requests</text>
+<text class="lb" x="46" y="210">on a task you would really use</text>
+<text class="lb" x="46" y="322">prices seen in the app at launch</text>
+<g class="nd" data-dwell="1000" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · Start on free</text><text class="s" x="16" y="43">R$ 0, a quota that renews itself</text></g>
+<g class="nd wait" data-dwell="2200" data-checks="week 1|week 2 ✓" data-pref="usage:" transform="translate(30,124)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · Use it for two weeks</text><text class="s" x="16" y="43">and see how much you use</text></g>
+<g class="nd wait" data-dwell="2600" data-checks="no: stay on free|yes, before midweek" data-pref="limit:" transform="translate(30,240)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · Hit the limit early?</text><text class="s" x="16" y="43">before the middle of the week</text></g>
+<g class="nd" data-dwell="1500" transform="translate(30,346)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">4 · Then Power pays off</text><text class="s" x="16" y="43">R$ 86 per month</text></g>
+<text class="ping" x="180" y="436" text-anchor="middle" data-ping></text>
+<circle class="ring" r="20"/><circle class="tok" r="9"/>
+</svg>
+</div>
+      </div>
+      <div class="jl-txt">
+      <p class="num">Part 3</p>
+      <h3>Which plan to choose</h3>
+      <p class="bom">So you don't pay before you need to.</p>
+      <p>Free (R$ 0, with a usage quota that renews on its own), Power (R$ 86 per month) or Máximo (R$ 429 per month). These are the prices seen in the app at launch: Meta has not published an official price table for Brazil, so check in the app before subscribing. The rule: use the free plan for two weeks. Power is only worth it if you hit the limit before the middle of the week, on tasks you would really use. Máximo, only if you already live at Power's limit.</p>
+      <p class="analogia"><b>In everyday terms:</b> a phone plan. You find out how much you use on the basic plan before paying for the bigger one.</p>
+      <ul class="chips"><li>start on free</li><li>2 weeks</li><li>Power if the limit runs out early</li></ul>
+      <p class="origem">In the kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/qual-plano.md" target="_blank" rel="noopener">which plan to choose</a> (in Portuguese).</p>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-diag">
+<div class="diag" data-diag>
+<div class="ctl"><span data-rot>The first week</span><button type="button" data-btn>Pause</button></div>
+<svg viewBox="0 0 360 520" role="img" aria-label="Diagram of the first week: day 1 sign in, days 2 and 3 prices and an alert, day 4 read-only email, days 5 and 6 mini-app and subscriptions, day 7 review and decide on the plan">
+<line class="lnk" x1="30" y1="76" x2="30" y2="440"/>
+<g class="nd" data-dwell="1000" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">Day 1 · Sign in</text><text class="s" x="16" y="43">Meta account, avatar, WhatsApp</text></g>
+<g class="nd" data-dwell="1000" transform="translate(30,112)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">Days 2 and 3 · Prices</text><text class="s" x="16" y="43">compare and turn on an alert</text></g>
+<g class="nd" data-dwell="1000" transform="translate(30,204)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">Day 4 · Read-only email</text><text class="s" x="16" y="43">and a summary every morning</text></g>
+<g class="nd" data-dwell="1000" transform="translate(30,296)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">Days 5 and 6 · Mini-app</text><text class="s" x="16" y="43">and forgotten subscriptions</text></g>
+<g class="nd wait" data-dwell="2200" data-checks="connections reviewed|plan decided ✓" data-pref="" transform="translate(30,388)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">Day 7 · Review and decide</text><text class="s" x="16" y="43">connections, permissions, plan</text></g>
+<text class="ping" x="180" y="500" text-anchor="middle" data-ping></text>
+<circle class="ring" r="20"/><circle class="tok" r="9"/>
+</svg>
+</div>
+      </div>
+      <div class="jl-txt">
+      <p class="num">Part 4</p>
+      <h3>The first week</h3>
+      <p class="bom">To start without rushing and without surprises.</p>
+      <p>One step per day: sign in and turn on WhatsApp, compare the price of something you were going to buy anyway, turn on an alert, connect your email as read-only, create your first mini-app, find forgotten subscriptions and, on day 7, review the connections and decide on the plan. By the end of the week you know what Muse solves in your routine, without having given it access to your money.</p>
+      <p class="analogia"><b>In everyday terms:</b> the first week at a new job. Nobody gets the cash register key on day one.</p>
+      <ul class="chips"><li>7 days</li><li>one request per day</li><li>no card</li></ul>
+      <p class="origem">In the kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/primeira-semana.md" target="_blank" rel="noopener">the first week</a> (in Portuguese).</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Ready-made requests</th><th>Safety rules</th><th>Which plan</th><th>First week</th></tr></thead>
+    <tbody>
+      <tr><th>Answers</th><td>what to ask</td><td>how far to unlock</td><td>how much to pay</td><td>where to start</td></tr>
+      <tr><th>When to use</th><td>every time you ask for something</td><td>before connecting email, bank or card</td><td>after two weeks of use</td><td>from day 1 to day 7</td></tr>
+      <tr><th>What you get</th><td>15 requests to paste</td><td>8 rules and a warning sign</td><td>a rule in 3 steps</td><td>one step per day</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== KEY QUESTIONS ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Key questions</p>
+  <h2>Three questions before letting Muse act</h2>
+
+  <div class="questao" id="dinheiro">
+  <h3 class="q-tit"><span>1</span>Can it spend my money on its own?</h3>
+  <p class="sub">It shouldn't, and you have ways to check. Muse asks for your approval before buying something or sending an email. The risk grows as you connect more things: a misinterpretation, or a malicious website trying to give it orders.</p>
+  <figure class="largo m"><img src="../assets/q-dinheiro.jpg" alt="Hand holding a phone with a confirmation screen and a card with a padlock in the background" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What Muse does</h3>
+      <ul class="lista sim">
+        <li><div><strong>Asks for approval before sensitive actions.</strong><span>Like a purchase or an email. You define what it can access.</span></div></li>
+        <li><div><strong>Keeps passwords and cards out of the agent's reach.</strong><span>They sit in a vault on its cloud computer: the agent doesn't see the password or the card number.</span></div></li>
+        <li><div><strong>Today, with most partners, it researches and compares.</strong><span>A booking closed by the agent itself was reported only with Movida.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>What you do</h3>
+      <ul class="lista sim">
+        <li><div><strong>Start with what doesn't touch money.</strong><span>In the first week, research and comparison only.</span></div></li>
+        <li><div><strong>Write "don't buy" in the request.</strong><span>The kit's requests already include it.</span></div></li>
+        <li><div><strong>Read the whole approval request.</strong><span>Amount, store, address and quantity.</span></div></li>
+        <li><div><strong>When in doubt, say no.</strong><span>And open the store's page to check before approving.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>In everyday terms:</b> you send someone you trust to get a quote at the store, but the card stays with you until you see the bill.</p>
+  </div>
+
+  <div class="questao" id="conversas">
+  <h3 class="q-tit"><span>2</span>What happens to my conversations?</h3>
+  <p class="sub">According to launch news reports, the use of conversations to train Meta's AI is on by default. You can check this in the settings and decide whether to keep it.</p>
+  <figure class="largo m"><img src="../assets/q-privacidade.jpg" alt="Woman tapping an on/off switch on her phone screen" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco">
+      <h3>What is known</h3>
+      <p>The use of conversations to train the AI is on when you start. Whether it stays that way is up to you.</p>
+      <p class="mut">Source: news reports from December 3 to 6, 2026, checked on December 7, 2026.</p>
+    </div>
+    <div class="bloco">
+      <h3>What to do</h3>
+      <ul class="lista sim">
+        <li><div><strong>Check privacy in the settings.</strong><span>Decide whether to keep training turned on.</span></div></li>
+        <li><div><strong>Review the connections once a week.</strong><span>Disconnect what you didn't use.</span></div></li>
+        <li><div><strong>Turn on two-step verification.</strong><span>On your Meta account: besides the password, a code on your phone.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  </div>
+
+  <div class="questao" id="lojas">
+  <h3 class="q-tit"><span>3</span>Does it work with the stores I use?</h3>
+  <p class="sub">It depends on the store. Muse arrived with more than 20 commercial partners, and some big ones were left out.</p>
+  <figure class="largo m"><img src="../assets/q-lojas.jpg" alt="Phone surrounded by shopping bags and boxes, a suitcase and a ticket" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Who's in</h3>
+      <p>Among the launch partners: Magalu, Shopee, VTEX, Gocase, Decolar, CVC, Localiza, Movida, Cinépolis, Cogna, Wellhub and RD Saúde.</p>
+    </div>
+    <div class="bloco">
+      <h3>Who's out</h3>
+      <p>Mercado Livre and Amazon are not among the partners. And a partner may not be enabled on your account yet: if the request doesn't move forward, that's why.</p>
+    </div>
+  </div>
+  </div>
+</div></section>
+
+<!-- ========== BEFORE YOU START ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before you start</p>
+  <h2>What you need, and what the kit doesn't promise</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>You need</h3>
+      <ul class="lista sim">
+        <li><div><strong>A Meta account and to be 18 or older.</strong><span>That's what you use to sign in to Muse.</span></div></li>
+        <li><div><strong>The app, the website or WhatsApp.</strong><span>The app is available for iPhone and Android. On WhatsApp the rollout is gradual and it doesn't work on Business accounts.</span></div></li>
+        <li><div><strong>A few minutes a day, for one week.</strong><span>One step per day, as in the kit's plan.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>The kit doesn't promise</h3>
+      <ul class="lista">
+        <li><div><strong>To be from Meta.</strong><span>It's an independent analysis by INEMA, not affiliated with Meta.</span></div></li>
+        <li><div><strong>Official prices.</strong><span>The plan prices are the ones seen in the app at launch. Check in the app before subscribing.</span></div></li>
+        <li><div><strong>The size of the free plan.</strong><span>The limit in Brazil has not been disclosed.</span></div></li>
+        <li><div><strong>That every partner is on your account.</strong><span>Some requests depend on it.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== IN PRACTICE ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">In practice</p>
+  <h2>To start, paste the first request into Muse</h2>
+  <ol class="tres">
+    <li><p>Sign in to Muse through the app, the website or WhatsApp, with your Meta account. Choose a name and an avatar.</p></li>
+    <li><p>Copy the request below, replace what's between &lt; &gt; with the product you were going to buy anyway and paste it into Muse.</p></li>
+    <li><p>Read the table you get back. On the following days, follow the first week: one step per day.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>Kit request no. 1: compare prices, without buying anything.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the request</span></button>
+    </div>
+<pre id="pedidoTxt">Search for the &lt;product, model and color&gt; in the partner stores and show me a table with store, upfront price, installment price, shipping to postal code (CEP) &lt;CEP&gt; and delivery time. Don't buy anything.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Just want to read, without opening Muse?</h3><p class="mut">The four parts of the kit are short texts you can read on your phone: <a href="https://github.com/inematds/muse-no-brasil/tree/main/kit" target="_blank" rel="noopener">the kit folder</a> (in Portuguese) has the requests, the rules, the plans and the week.</p></div>
+    <div class="bloco"><h3>Where is the kit?</h3><p class="mut">There's nothing to install. The whole kit is in the repository <a href="https://github.com/inematds/muse-no-brasil" target="_blank" rel="noopener">github.com/inematds/muse-no-brasil</a>. You open Muse through the app, the website or WhatsApp.</p></div>
+    <div class="bloco"><h3>Is it technical?</h3><p class="mut">No. The kit is just text. The <a href="https://github.com/inematds/muse-no-brasil#readme" target="_blank" rel="noopener">README</a> (in Portuguese) sums up the four parts and the path from start to finish.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VIDEO ========== -->
+<section id="video"><div class="wrap">
+  <p class="kicker">Video</p>
+  <h2>Understand it in a few minutes</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+</div></section>
+
+<!-- ========== NUMBERS ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">The numbers</p>
+  <h2>What is already known, with sources</h2>
+  <div class="numeros">
+    <div class="numero"><b>Dec 3</b><span>2026: Muse was released in Brazil, about 3 months after the United States (September 8, 2026).</span></div>
+    <div class="numero"><b>20+</b><span>commercial partners at launch, from stores to travel, cinema and health.</span></div>
+    <div class="numero"><b>R$ 86</b><span>per month on Power, with 500 million tokens per week. Price seen in the app at launch.</span></div>
+    <div class="numero"><b>R$ 429</b><span>per month on Máximo, with 3 billion tokens per week. Price seen in the app at launch.</span></div>
+  </div>
+  <p class="sub">A token is the unit that measures AI usage: a small piece of text it reads or writes. The paid plans use Muse Wonder. Sources: news reports from December 3 to 6, 2026 and the launch partners image, checked on December 7, 2026. There is no official price table for Brazil.</p>
+</div></section>
+
+<!-- ========== QUESTIONS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Questions</p>
+  <h2>Questions before you start</h2>
+  <div class="faq">
+    <details><summary>Is the kit from Meta?</summary><p>No. It's an independent analysis by INEMA, not affiliated with Meta. Nothing here is a seal or recommendation from the company.</p></details>
+    <details><summary>Do I need to pay anything?</summary><p>The kit is free. Muse has a free plan with a quota that renews on its own; the paid plans appeared in the app at launch at R$ 86 and R$ 429 per month.</p></details>
+    <details><summary>Does it work on WhatsApp?</summary><p>Yes, with a gradual rollout and not on Business accounts. It also works in the app (iPhone and Android) and on the website.</p></details>
+    <details><summary>Does it buy on its own?</summary><p>It asks for your approval before buying. And today, with most partners, what it does is research and compare.</p></details>
+    <details><summary>Why start without a card?</summary><p>Because the more you connect, the bigger the damage from a misinterpretation or from a website trying to give it orders. In the first week you find out what it solves without risking anything.</p></details>
+    <details><summary>Do the requests work on the free plan?</summary><p>The research and comparison ones are the recommended ones to start with. The free plan's limit in Brazil has not been disclosed: if it runs out early, use the which-plan rule.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== CLOSING ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>What about you: would you let Muse shop for you?</h2>
+  <p>Share your answer and see other kits at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>. The Muse in Brazil kit is free, right on the internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Go to the first request</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Muse in Brazil · an INEMA kit · independent analysis, not affiliated with Meta</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/muse-no-brasil" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+
+<script>
+(function(){
+  /* theme: moved from the top to the footer */
+  var K='muse-no-brasil-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? 'Dark theme' : 'Light theme'; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copy the request: direct copy first (works with the page opened as a file), then the clipboard */
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent='Copied'; av.textContent='Request copied.'; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent='Select the text and copy it'; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);   /* if the browser doesn't respond, leave the text selected */
+    }else{ falhou(); }
+  });
+})();
+</script>
+<script>
+/* Diagrams: a single rAF loop, paused when off screen; reduced motion = final state, still. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var MOVE=650, PAUSA_FIM=1600;
+  var LBL={pausar:'Pause',repetir:'Replay'};
+  var diags=[].slice.call(document.querySelectorAll('[data-diag]')).map(function(el){
+    var svg=el.querySelector('svg'),nds=[].slice.call(svg.querySelectorAll('.nd')),tok=svg.querySelector('.tok'),ring=svg.querySelector('.ring'),ping=svg.querySelector('[data-ping]'),btn=el.querySelector('[data-btn]');
+    var pts=nds.map(function(n){var m=/translate\(([\d.]+),([\d.]+)\)/.exec(n.getAttribute('transform'));return{x:+m[1],y:+m[2]+28,dw:+(n.getAttribute('data-dwell')||900),ck:(n.getAttribute('data-checks')||'').split('|').filter(Boolean),pref:n.getAttribute('data-pref')||''}});
+    var tl=[],acc=0;pts.forEach(function(p,i){if(i>0){tl.push({k:'m',a:i-1,b:i,t0:acc,t1:acc+MOVE});acc+=MOVE}tl.push({k:'d',i:i,t0:acc,t1:acc+p.dw});acc+=p.dw});
+    var d={el:el,nds:nds,tok:tok,ring:ring,ping:ping,btn:btn,pts:pts,tl:tl,total:acc+PAUSA_FIM,t:0,vis:false,play:!reduz,fim:false};
+    btn.onclick=function(){if(d.fim||reduz){d.t=0;d.fim=false;d.play=true}else d.play=!d.play;btn.textContent=d.play?LBL.pausar:LBL.repetir;if(reduz&&d.play)reduzFinal(d,true);kick()};
+    if(reduz){btn.textContent=LBL.repetir;reduzFinal(d)}else desenha(d,0);
+    return d});
+  function reduzFinal(d,toca){if(toca){d.play=true;return}var p=d.pts[d.pts.length-1];d.nds.forEach(function(n){n.classList.add('on')});d.tok.setAttribute('cx',p.x);d.tok.setAttribute('cy',p.y);d.ping.textContent='';d.play=false}
+  function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+  function desenha(d,t){
+    var seg=null;for(var i=0;i<d.tl.length;i++){if(t>=d.tl[i].t0&&t<d.tl[i].t1){seg=d.tl[i];break}}
+    var x,y,ativo,txt='',anel=0;
+    if(!seg){var p=d.pts[d.pts.length-1];x=p.x;y=p.y;ativo=d.pts.length-1}
+    else if(seg.k==='m'){var a=d.pts[seg.a],b=d.pts[seg.b],f=ease((t-seg.t0)/(seg.t1-seg.t0));x=a.x;y=a.y+(b.y-a.y)*f;ativo=seg.a}
+    else{var q=d.pts[seg.i];x=q.x;y=q.y;ativo=seg.i;if(q.ck.length){var fr=(t-seg.t0)/(seg.t1-seg.t0),k=Math.min(q.ck.length-1,Math.floor(fr*q.ck.length));txt=q.pref+' '+q.ck[k];anel=(fr*q.ck.length)%1}}
+    d.nds.forEach(function(n,j){n.classList.toggle('on',j<=ativo)});
+    d.tok.setAttribute('cx',x);d.tok.setAttribute('cy',y);
+    d.ring.setAttribute('cx',x);d.ring.setAttribute('cy',y);d.ring.setAttribute('r',10+anel*22);d.ring.style.opacity=anel?(1-anel)*.8:0;
+    d.ping.textContent=txt;
+  }
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){diags.forEach(function(d){if(d.el===e.target)d.vis=e.isIntersecting})});kick()},{threshold:.15}):null;
+  diags.forEach(function(d){if(io)io.observe(d.el);else d.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&diags.some(function(d){return d.vis&&d.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult);ult=now;var algum=false;
+    diags.forEach(function(d){if(!d.vis||!d.play)return;algum=true;d.t+=dt;if(d.t>=d.total){d.t=0}desenha(d,d.t)});
+    if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
