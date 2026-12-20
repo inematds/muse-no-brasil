@@ -19,6 +19,12 @@ traz o caminho da primeira semana em quatro partes: pedidos prontos, regras de s
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/muse-no-brasil/guia/**
 
+## 🎬 Vídeos
+
+- Short: [o Muse te lembra de quem ficou sem resposta, e a decisão de enviar continua sua](https://youtube.com/shorts/SaeqA43XACA)
+- Explicativo: [o que o Muse faz no Brasil](https://www.youtube.com/watch?v=YZXyeRJ3DtM)
+- Short: [o Muse faz o que você salvou e esqueceu](https://youtube.com/shorts/ZZu-e7ko-EE)
+
 ## Para começar
 
 Entre no Muse (app, site ou WhatsApp) com a sua conta da Meta e cole o pedido nº 1, trocando o que está entre `< >`:

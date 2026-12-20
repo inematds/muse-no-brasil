@@ -19,6 +19,12 @@ Just read and paste into Muse; there's nothing to install.
 
 Full guide (landing + step by step): **https://inematds.github.io/muse-no-brasil/guia/en/**
 
+## 🎬 Videos
+
+- Short: [Muse reminds you who you haven’t replied to, and you still decide whether to send a reply](https://youtube.com/shorts/SaeqA43XACA) (in Portuguese)
+- Explainer: [what Muse does in Brazil](https://www.youtube.com/watch?v=YZXyeRJ3DtM) (in Portuguese)
+- Short: [Muse takes care of what you saved and forgot about](https://youtube.com/shorts/ZZu-e7ko-EE) (in Portuguese)
+
 ## Getting started
 
 Sign in to Muse (app, website or WhatsApp) with your Meta account and paste request no. 1, replacing what's between `< >`:

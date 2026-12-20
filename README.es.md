@@ -21,6 +21,12 @@ Solo hay que leer y pegar en Muse; no hay nada que instalar.
 
 Guía completa (landing + paso a paso): **https://inematds.github.io/muse-no-brasil/guia/es/**
 
+## 🎬 Vídeos
+
+- Short: [Muse te recuerda a quién le debes una respuesta y tú decides si la envías](https://youtube.com/shorts/SaeqA43XACA) (en portugués)
+- Vídeo explicativo: [qué hace Muse en Brasil](https://www.youtube.com/watch?v=YZXyeRJ3DtM) (en portugués)
+- Short: [Muse se encarga de lo que guardaste y olvidaste](https://youtube.com/shorts/ZZu-e7ko-EE) (en portugués)
+
 ## Para empezar
 
 Entra a Muse (app, sitio web o WhatsApp) con tu cuenta de Meta y pega el pedido n.º 1, cambiando lo que está entre `< >`:
