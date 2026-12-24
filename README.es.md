@@ -46,6 +46,23 @@ En los días siguientes, sigue `kit/primeira-semana.md`.
 | [`kit/qual-plano.md`](kit/qual-plano.md) | gratis, Power (R$ 86) o Máximo (R$ 429), valores vistos en la app en el lanzamiento: la regla práctica |
 | [`kit/primeira-semana.md`](kit/primeira-semana.md) | un paso por día, del registro a la primera mini-app |
 
+## Qué incluye el kit
+
+Este kit te ayuda a empezar a usar Muse en el día a día, con pedidos listos y reglas claras, sin correr el riesgo de que gaste lo que no debía. Para eso, recibes lo siguiente:
+
+**Los pedidos para copiar y pegar**
+
+- **[Pedidos de precios y compras (en portugués)](kit/pedidos-prontos.md)**: compara precios en las tiendas asociadas, avisa cuando el precio baja, suma la lista del supermercado y da seguimiento a tus pedidos en camino.
+- **[Pedidos de viaje (en portugués)](kit/pedidos-prontos.md)**: pide tres opciones de viaje dentro de tu presupuesto, vigila el precio del pasaje y avisa si el vuelo cambia.
+- **[Pedidos de rutina y trabajo (en portugués)](kit/pedidos-prontos.md)**: resume el correo del día, encuentra suscripciones olvidadas, investiga con fuentes y escribe borradores sin enviarlos.
+- **[Pedidos de mini-app (en portugués)](kit/pedidos-prontos.md)**: pide a Muse una herramienta solo tuya: control de gastos, entrenamiento de la semana o comparador de cotizaciones.
+
+**Lo que viene incluido para usarlo con seguridad**
+
+- **[Lista de seguridad (en portugués)](kit/checklist-seguranca.md)**: trae 8 reglas para marcar antes de conectar el correo o la tarjeta y dice qué hacer si aparece una solicitud de aprobación extraña.
+- **[Qué plan elegir (en portugués)](kit/qual-plano.md)**: compara los planes gratis, Power y Máximo, con los precios vistos en el lanzamiento, y dice cuándo conviene cambiar.
+- **[Guía de la primera semana (en portugués)](kit/primeira-semana.md)**: muestra un paso por día, del registro a la elección del plan, e indica qué pedido listo usar.
+
 ## El proceso, de principio a fin
 
 1. 🧠 Leer `kit/primeira-semana.md` y seguir el día 1 (registro, avatar, WhatsApp).

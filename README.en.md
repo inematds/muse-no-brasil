@@ -44,6 +44,23 @@ On the following days, follow `kit/primeira-semana.md`.
 | [`kit/qual-plano.md`](kit/qual-plano.md) | free, Power (R$ 86) or Máximo (R$ 429), prices seen in the app at launch: the practical rule |
 | [`kit/primeira-semana.md`](kit/primeira-semana.md) | one step per day, from sign-up to the first mini-app |
 
+## What’s in the kit
+
+This kit helps you start using Muse in your everyday life, with ready-made requests and clear rules, without the risk of it spending what it shouldn't. Here’s what you get:
+
+**The requests to copy and paste**
+
+- **[Price and shopping requests (in Portuguese)](kit/pedidos-prontos.md)**: compares prices at partner stores, lets you know when the price drops, adds up your grocery list and tracks your orders.
+- **[Travel requests (in Portuguese)](kit/pedidos-prontos.md)**: asks for three trip options within your budget, watches the ticket price and lets you know if the flight changes.
+- **[Routine and work requests (in Portuguese)](kit/pedidos-prontos.md)**: summarizes the day's email, finds forgotten subscriptions, researches with sources and writes drafts without sending them.
+- **[Mini-app requests (in Portuguese)](kit/pedidos-prontos.md)**: asks Muse for a tool that's all yours: an expense tracker, a weekly workout plan or a quote comparison tool.
+
+**What comes with it so you can use it safely**
+
+- **[Safety checklist (in Portuguese)](kit/checklist-seguranca.md)**: gives you 8 rules to check off before connecting email or a card and tells you what to do if a strange approval request comes up.
+- **[Which plan to choose (in Portuguese)](kit/qual-plano.md)**: compares the free, Power and Máximo plans, with prices as seen at launch, and tells you when it's worth switching.
+- **[First-week roadmap (in Portuguese)](kit/primeira-semana.md)**: shows one step per day, from sign-up to choosing a plan, and points out which ready-made request to use.
+
 ## The process, from start to finish
 
 1. 🧠 Read `kit/primeira-semana.md` and follow day 1 (sign-up, avatar, WhatsApp).

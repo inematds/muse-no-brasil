@@ -44,6 +44,23 @@ Nos dias seguintes, siga `kit/primeira-semana.md`.
 | [`kit/qual-plano.md`](kit/qual-plano.md) | grátis, Power (R$ 86) ou Máximo (R$ 429), valores vistos no app no lançamento: a regra prática |
 | [`kit/primeira-semana.md`](kit/primeira-semana.md) | um passo por dia, do cadastro ao primeiro mini-app |
 
+## O que vem no kit
+
+Este kit serve para você começar a usar o Muse no dia a dia, com pedidos prontos e regras claras, sem correr o risco de ele gastar o que não devia. Para isso, você recebe:
+
+**Os pedidos para copiar e colar**
+
+- **[Pedidos de preço e compras](kit/pedidos-prontos.md)**: compara preços nas lojas parceiras, avisa quando o valor cai, soma a lista do mercado e acompanha encomendas.
+- **[Pedidos de viagem](kit/pedidos-prontos.md)**: pede três opções de viagem dentro do seu orçamento, vigia o preço da passagem e avisa se o voo mudar.
+- **[Pedidos de rotina e trabalho](kit/pedidos-prontos.md)**: resume o e-mail do dia, acha assinaturas esquecidas, pesquisa com fontes e escreve rascunhos sem enviar.
+- **[Pedidos de mini-app](kit/pedidos-prontos.md)**: pede ao Muse uma ferramenta só sua: controle de gastos, treino da semana ou comparador de orçamentos.
+
+**O que vem junto para usar com segurança**
+
+- **[Checklist de segurança](kit/checklist-seguranca.md)**: traz 8 regras para marcar antes de conectar e-mail ou cartão e diz o que fazer se surgir uma aprovação estranha.
+- **[Qual plano escolher](kit/qual-plano.md)**: compara os planos Grátis, Power e Máximo, com preços vistos no lançamento, e diz quando vale trocar.
+- **[Roteiro da primeira semana](kit/primeira-semana.md)**: mostra um passo por dia, do cadastro à escolha do plano, e indica qual pedido pronto usar.
+
 ## O processo, do início ao fim
 
 1. 🧠 Ler `kit/primeira-semana.md` e seguir o dia 1 (cadastro, avatar, WhatsApp).
