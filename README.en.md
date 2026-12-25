@@ -44,6 +44,14 @@ On the following days, follow `kit/primeira-semana.md`.
 | [`kit/qual-plano.md`](kit/qual-plano.md) | free, Power (R$ 86) or Máximo (R$ 429), prices seen in the app at launch: the practical rule |
 | [`kit/primeira-semana.md`](kit/primeira-semana.md) | one step per day, from sign-up to the first mini-app |
 
+## How much it costs
+
+The guide and the kit are free. You use Muse with your Meta account: there's a free plan, with a limited quota. The paid ones are Power (R$ 86/month) and Máximo (R$ 429/month), prices seen in the app in December 2026. The kit doesn't include any pay-per-use charges. Check the price in the app.
+
+- **🧠 AI:** Muse researches, compares, summarizes, watches prices and builds mini-apps. Each task uses up your plan's quota, and daily routines use it every day.
+- **⚙️ Software, no AI:** Nothing to install. Reading the requests, the checklist and the plan for the week doesn't use any AI.
+- **🔌 External service:** The kit doesn't ask for an API key. Stores, email and WhatsApp are connected inside Muse. Purchases you approve are paid for separately.
+
 ## What’s in the kit
 
 This kit helps you start using Muse in your everyday life, with ready-made requests and clear rules, without the risk of it spending what it shouldn't. Here’s what you get:

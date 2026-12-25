@@ -44,6 +44,14 @@ Nos dias seguintes, siga `kit/primeira-semana.md`.
 | [`kit/qual-plano.md`](kit/qual-plano.md) | grátis, Power (R$ 86) ou Máximo (R$ 429), valores vistos no app no lançamento: a regra prática |
 | [`kit/primeira-semana.md`](kit/primeira-semana.md) | um passo por dia, do cadastro ao primeiro mini-app |
 
+## Quanto custa
+
+O guia e o kit são grátis. Você usa o Muse com a sua conta da Meta: há plano grátis, com cota limitada. Os pagos são Power (R$ 86/mês) e Máximo (R$ 429/mês), valores vistos no app em dezembro de 2026. O kit não traz cobrança por uso. Confira o preço no app.
+
+- **🧠 IA:** O Muse pesquisa, compara, resume, vigia preços e cria mini-apps. Cada tarefa gasta a cota do seu plano, e rotinas diárias gastam todo dia.
+- **⚙️ Programa, sem IA:** Nada para instalar. Ler os pedidos, a checklist e o roteiro da semana não gasta IA.
+- **🔌 Serviço externo:** O kit não pede chave de API. Lojas, e-mail e WhatsApp são ligados dentro do Muse. Compras que você aprovar são pagas à parte.
+
 ## O que vem no kit
 
 Este kit serve para você começar a usar o Muse no dia a dia, com pedidos prontos e regras claras, sem correr o risco de ele gastar o que não devia. Para isso, você recebe:
